@@ -8509,6 +8509,16 @@ div[id*="mic-access-tool-box"] button[class*="reset"] * {
   line-height: 1.8;
   margin-bottom: 16px;
 }
+
+.idf-services ul li a {
+  color: var(--primary, var(--background-color, var(--background, var(--bg-light, #11124A))));
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.idf-services ul li a:hover {
+  color: var(--secondary, var(--secondary-color, var(--secondary, #B8B8B8)));
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
